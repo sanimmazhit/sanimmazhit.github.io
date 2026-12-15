@@ -44,6 +44,18 @@ ul{padding-left:20px;margin:0 0 10px;font-size:15px;line-height:1.5}
 .pk .pr{font-family:'Amatic SC',cursive;font-weight:700;font-size:44px;color:#2B4C9B;line-height:1;margin-bottom:6px;-webkit-text-stroke:.6px #2B4C9B}
 .pk .bd{display:inline-block;background:#C8231B;color:#FFF;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:6px}
 .pk ul{padding-left:18px;margin:10px 0 0;font-size:14px;line-height:1.45}
+.rv{display:grid;gap:12px;margin-top:10px}
+@media(min-width:620px){.rv{grid-template-columns:repeat(2,1fr)}}
+.rv figure{margin:0;background:#FFFBF2;border:2px solid #1E1E1E;border-radius:12px;padding:16px;position:relative;display:flex;flex-direction:column}
+.rv figure:before{content:"\201C";font-family:Georgia,serif;font-size:56px;line-height:.6;height:24px;color:#E8930C;display:block}
+.rv figure:only-child,.rv figure:last-child:nth-child(odd){grid-column:1/-1}
+.rv .shot{width:100%;border-radius:10px;margin-bottom:10px;display:block}
+.rv blockquote{margin:0;font-size:14px;line-height:1.5;flex:1}
+.rv blockquote p{font-size:14px;margin:0 0 8px}
+.rv figcaption{display:flex;align-items:center;gap:10px;margin-top:10px;padding-top:10px;border-top:2px dotted #E2B9A6}
+.rv .av{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;background:#1F7A3A;color:#FFF;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
+.rv .who{font-weight:800;font-size:14px}
+.rv .uni{font-size:12px;color:#5A463B}
 .foot{text-align:center;font-size:14px}
 </style>
 </head>
@@ -58,7 +70,7 @@ ul{padding-left:20px;margin:0 0 10px;font-size:15px;line-height:1.5}
   <p><b>Обожаю путешествовать.</b> Помогаю организовать поездки по Европе и по Италии: маршруты, туры и отели. Даю свои личные рекомендации.</p>
   <p><b>Моя задача:</b> сделать ваш опыт в Италии незабываемым.</p>
   <nav style="margin-top:8px">
-    <a class="btn" href="#study">Учёба</a><a class="btn" href="#travel">Путешествия</a><a class="btn" href="#contacts">Контакты</a>
+    <a class="btn" href="#study">Учёба</a><a class="btn" href="#reviews">Отзывы</a><a class="btn" href="#travel">Путешествия</a><a class="btn" href="#contacts">Контакты</a>
   </nav>
 </header>
 
@@ -112,6 +124,25 @@ ul{padding-left:20px;margin:0 0 10px;font-size:15px;line-height:1.5}
   </ol>
   <p style="margin-top:12px">Подробный план поступления покажу на консультации или в ознакомительном звонке.</p>
   <p><a class="btn" href="https://wa.me/77711087843" target="_blank" rel="noopener">Записаться на консультацию</a></p>
+
+  <h2 id="reviews">Отзывы</h2>
+  <div class="rv">
+    <figure>
+      <!-- Фото по желанию: <img class="shot" src="фото.jpg" alt=""> -->
+      <blockquote>
+        <p>Хотим выразить огромную благодарность Сәнім за помощь и сопровождение на протяжении всего процесса поступления в университет Италии.</p>
+        <p>Спасибо Вам за профессионализм, терпение, внимание, поддержку и ответственное отношение на каждом этапе этого непростого пути. Для нас было очень важно знать, что рядом есть человек, на которого можно положиться и которому можно доверять.</p>
+        <p>Искренне благодарим Вас за Ваш труд и участие на протяжении всей работы! Желаем Вам успехов, благополучия и процветания в Вашей деятельности! ❤️</p>
+      </blockquote>
+      <figcaption>
+        <span class="av">Д</span>
+        <div><div class="who">Даяна и мама</div><div class="uni">Поступление в университет Италии</div></div>
+      </figcaption>
+    </figure>
+    <!-- Шаблон следующего отзыва: скопируйте <figure>…</figure> выше.
+         Аватар-фото: замените <span class="av">Д</span> на <img class="av" src="фото.jpg" alt="">
+         Большое фото (например, студент с письмом о зачислении): раскомментируйте строку <img class="shot">. -->
+  </div>
 
   <h2>Частые вопросы</h2>
   <div class="faq">
